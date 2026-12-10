@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="ops-build" content="20261210-2000" />
+<meta name="ops-build" content="20261210-2040" />
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Zeus Street Greek — Ops Tracker</title>
@@ -22675,7 +22675,7 @@ function UpdatePanel() {
   };
   const btn = (label, onClick, primary) => React.createElement("button", { onClick, className: "px-3 py-1.5 rounded text-sm font-medium" + (primary ? " text-white" : " border"), style: primary ? { background: T.navy } : { borderColor: T.line, color: T.navy } }, label);
   return React.createElement(Panel, { title: "Updates", icon: Download, className: "mt-4" },
-    React.createElement("p", { className: "text-xs mb-3", style: { color: T.muted } }, "Your data is kept in the database, so updating only changes the app itself — nothing you've entered is touched. Current version: ", React.createElement("b", null, current || "unknown"), "."),
+    React.createElement("p", { className: "text-xs mb-3", style: { color: T.muted } }, "Your data is kept in the database, so updating only changes the app itself — nothing you've entered is touched. Test update worked \u2705 \u2014 current version: ", React.createElement("b", null, current || "unknown"), "."),
     React.createElement("div", { className: "flex items-center gap-2 flex-wrap" },
       (state === "idle" || state === "uptodate" || state === "error") && btn("Check for updates", check, state === "idle"),
       state === "checking" && React.createElement("span", { className: "text-sm", style: { color: T.muted } }, "Checking…"),
